@@ -9,6 +9,7 @@
 | **Duración** | 70 minutos |
 | **Equipo** | Kali Linux (máquina virtual de la UD01) o Windows con Gpg4win (Kleopatra) |
 | **Criterios que trabaja** | RA4.d, RA4.f, RA4.g |
+| **Archivo de clave publica de la profesora**| [clave_publica_MLR.asc](./doc-adj/clave_publica_MLR.asc)|
 
 > **Objetivo:** cada persona crea su par de claves, intercambia su clave pública con su pareja y se envían un mensaje **cifrado** (confidencialidad) y **firmado** (autenticación, integridad y no repudio). **En la prueba práctica tendrás que hacer lo mismo con la clave pública del profesor/a.**
 
