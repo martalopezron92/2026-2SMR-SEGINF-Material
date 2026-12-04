@@ -10,8 +10,9 @@
 | **Equipo** | Kali Linux (máquina virtual de la UD01) o Windows con Gpg4win (Kleopatra) |
 | **Criterios que trabaja** | RA4.d, RA4.f, RA4.g |
 | **Archivo de clave publica de la profesora**| [clave_publica_MLR.asc](./doc-adj/clave_publica_MLR.asc)|
+| **Huella digital de la profesora**| 1EC9 9184 31F9 73FF ED73  6ABA 75CE 19E0 6E9C C336 |
 
-> **Objetivo:** cada persona crea su par de claves, intercambia su clave pública con su pareja y se envían un mensaje **cifrado** (confidencialidad) y **firmado** (autenticación, integridad y no repudio). **En la prueba práctica tendrás que hacer lo mismo con la clave pública del profesor/a.**
+> **Objetivo:** cada persona crea su par de claves, intercambia su clave pública con su pareja y se envían un mensaje **cifrado** (confidencialidad) y **firmado** (autenticación, integridad y no repudio). **Si no tienes la clave publica de ningun compañero utiliza la clave de la profesora que viene indicada en la tabla de arriba**
 
 Recuerda la regla de la sesión:
 
